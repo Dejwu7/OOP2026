@@ -10,8 +10,8 @@ Referencja - w Java poprostu nazwa zmiennej (nie dotyczy typów prostych czyli i
   *w konstruktorze ustaw referencje na zmienna name*
 
   `
-  public Animal(String name) {    
-    this.name = name;    
+  public Animal(String name) {
+    this.name = name;
   }
   `
 

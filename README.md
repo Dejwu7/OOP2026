@@ -47,5 +47,5 @@ Konstruktor:
   - referencja this oznacza konkretne pole w konkretnym obiekcie
 
 Tworzenie obiektów:
-  NazwaKlasy nazwaObiektu = new NazwaKlasy(); <- w nawiasie mamy argumenty
+  - NazwaKlasy nazwaObiektu = new NazwaKlasy(); <- w nawiasie mamy argumenty
   

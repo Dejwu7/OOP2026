@@ -9,9 +9,11 @@ Referencja - w Java poprostu nazwa zmiennej (nie dotyczy typów prostych czyli i
 
   *w konstruktorze ustaw referencje na zmienna name*
 
+  `
   public Animal(String name) {
     this.name = name;
   }
+  `
 
 Klasa:
   - Struktura kodu:
@@ -34,11 +36,13 @@ Konstruktor:
   - przykład konstruktora:
     
     *mamy klasę Animal z dwoma polami (String) name, (int) age*
-    
+
+    `
     public Animal(String name, int age) {
       this.name = name;
       this.age = age;
     }
+    `
 
   - referencja this oznacza konkretne pole w konkretnym obiekcie
 

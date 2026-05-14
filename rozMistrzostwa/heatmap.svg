@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <path d="M 50 200 L 200 200 L 150 280 L 50 250 Z" fill="#0055A4" stroke="white" stroke-width="2" />
+  <text x="125" y="245" font-family="Arial" font-size="16" fill="#333" text-anchor="middle">Meksyk</text>
+  <path d="M 50 100 L 250 100 L 250 200 L 50 200 Z" fill="#009246" stroke="white" stroke-width="2" />
+  <text x="150" y="155" font-family="Arial" font-size="16" fill="#333" text-anchor="middle">USA</text>
+  <path d="M 50 20 L 250 20 L 250 100 L 50 100 Z" fill="#009246" stroke="white" stroke-width="2" />
+  <text x="150" y="65" font-family="Arial" font-size="16" fill="#333" text-anchor="middle">Kanada</text>
+</svg>
